@@ -32,7 +32,6 @@ class _ScanScreenState extends State<ScanScreen> {
 
   void _przejdzDoKolejki(String kod) {
     if (kod.isEmpty) return;
-    // pushReplacement sprawia, że po wejściu w stan kolejki, przycisk "wstecz" nie cofnie nas do skanera
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(
